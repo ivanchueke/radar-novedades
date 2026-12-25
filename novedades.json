@@ -1,0 +1,898 @@
+{
+ "generated": "2026-12-25",
+ "week": {
+  "start": "2026-12-18",
+  "end": "2026-12-25"
+ },
+ "error": null,
+ "genres": [
+  {
+   "genre": "house",
+   "tracks": [
+    {
+     "id": "372SGUZYoWNRJYwCrQ6V6W",
+     "name": "My Place (Marc Gonen Remix)",
+     "artists": [
+      "Josh Baker",
+      "Poppy Baskcomb",
+      "Marc Gonen"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e023f9f1d6e34f0d63c77ab37e9",
+     "image_small": "https://i.scdn.co/image/ab67616d000048513f9f1d6e34f0d63c77ab37e9",
+     "type": "single",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "genre": "indie dance",
+   "tracks": [
+    {
+     "id": "6R8P9Y4QHsJyvS7UNTYAfT",
+     "name": "Diabla",
+     "artists": [
+      "Liza Lee"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e026691e946d4154cbea5b4d9b1",
+     "image_small": "https://i.scdn.co/image/ab67616d000048516691e946d4154cbea5b4d9b1",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "4wHfVH02mvk7c7lRjoTYx3",
+     "name": "De La Groove",
+     "artists": [
+      "Kadosh"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02bd56c72340a2299ccee58490",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851bd56c72340a2299ccee58490",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "0ahVsOYE5nzAuX0J0UFfWi",
+     "name": "Madre Vida - R3HAB Remix",
+     "artists": [
+      "Cumbiafrica",
+      "R3HAB"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02d730230c4ef41ca450fa79e3",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851d730230c4ef41ca450fa79e3",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "5Ohzsdnki4TkH5eLQnkRqr",
+     "name": "Don't Stop",
+     "artists": [
+      "Acrobat"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0277d1b9f57c2e97da38b73a51",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485177d1b9f57c2e97da38b73a51",
+     "type": "single",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "6pvQ1wALFmaLAAc9hQlEO1",
+     "name": "Pressure",
+     "artists": [
+      "Acrobat"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0277d1b9f57c2e97da38b73a51",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485177d1b9f57c2e97da38b73a51",
+     "type": "single",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "6wcZSFhgH2mDjiWBZLEmQK",
+     "name": "Got Your Love",
+     "artists": [
+      "TIMELAPSE",
+      "Yulia Niko"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e025700cd9700cc51478d2e5555",
+     "image_small": "https://i.scdn.co/image/ab67616d000048515700cd9700cc51478d2e5555",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "506lgCMeNIq9aX491tnlWo",
+     "name": "Talk to Me - Original Mix",
+     "artists": [
+      "DEFLEE",
+      "Margaryan"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0295036370cd491173808ee6e8",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485195036370cd491173808ee6e8",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "0QBz76eydi6w82ue90K3WZ",
+     "name": "Walking - Dub Pepper, Anza Remix",
+     "artists": [
+      "Arkaim",
+      "DUB PEPPER",
+      "Anza"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02eada19fb2e415330d1384438",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851eada19fb2e415330d1384438",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "5gQM6wRjGGzn95oQ9VHXMv",
+     "name": "Brutality - Radio Mix",
+     "artists": [
+      "Para Noir"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0270101962aa5834ae965816e2",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485170101962aa5834ae965816e2",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "0Wtp5VIe8ZXIoySFRRA2wi",
+     "name": "Alpha Phythm",
+     "artists": [
+      "Rendelman",
+      "Mila Rubio"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02fb975840558948b1c2e64fca",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851fb975840558948b1c2e64fca",
+     "type": "single",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "genre": "indie tipo cerato",
+   "tracks": [
+    {
+     "id": "3UZTqpQ5IPHVeV0pKes6iB",
+     "name": "Euphoria",
+     "artists": [
+      "BOg"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0243e43227f19db7e7b32c82d2",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485143e43227f19db7e7b32c82d2",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "0oVvwG5TAudjTujizxPsJN",
+     "name": "Crew - OZBEK Remix",
+     "artists": [
+      "Anderson Bourne",
+      "OZBEK"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02ee6918d7a586ee8360992d47",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851ee6918d7a586ee8360992d47",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "0Wtp5VIe8ZXIoySFRRA2wi",
+     "name": "Alpha Phythm",
+     "artists": [
+      "Rendelman",
+      "Mila Rubio"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02fb975840558948b1c2e64fca",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851fb975840558948b1c2e64fca",
+     "type": "single",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "genre": "melodic",
+   "tracks": [
+    {
+     "id": "3lHImzz8gVUucVzlaWB1Lq",
+     "name": "In the Palm of My Hand",
+     "artists": [
+      "Nora En Pure"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0280534495554ad7ff424eb895",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485180534495554ad7ff424eb895",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "1UJVoUhZnVKpVI6GEPQzSN",
+     "name": "In the Palm of My Hand - Extended Mix",
+     "artists": [
+      "Nora En Pure"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0280534495554ad7ff424eb895",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485180534495554ad7ff424eb895",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "0ahVsOYE5nzAuX0J0UFfWi",
+     "name": "Madre Vida - R3HAB Remix",
+     "artists": [
+      "Cumbiafrica",
+      "R3HAB"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02d730230c4ef41ca450fa79e3",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851d730230c4ef41ca450fa79e3",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "4lRTf1R5RDGHczFAoigc8S",
+     "name": "Aporia",
+     "artists": [
+      "Mind Reflection",
+      "Baris Unal"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e028dfad949456cdde509d23736",
+     "image_small": "https://i.scdn.co/image/ab67616d000048518dfad949456cdde509d23736",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "2qPiLYdSmfUJKYQuBM6aUV",
+     "name": "Disco",
+     "artists": [
+      "Celentano"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02054a3ca0ab5ddfc11384d062",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851054a3ca0ab5ddfc11384d062",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "06cyWB4EUXCHPvjyxvaLHw",
+     "name": "I Like It",
+     "artists": [
+      "Vylow"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02c188173165a80d3244c676d5",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851c188173165a80d3244c676d5",
+     "type": "single",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "372SGUZYoWNRJYwCrQ6V6W",
+     "name": "My Place (Marc Gonen Remix)",
+     "artists": [
+      "Josh Baker",
+      "Poppy Baskcomb",
+      "Marc Gonen"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e023f9f1d6e34f0d63c77ab37e9",
+     "image_small": "https://i.scdn.co/image/ab67616d000048513f9f1d6e34f0d63c77ab37e9",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "2tDc3VT478FtsznP9l9UVa",
+     "name": "Down In It - Short Version",
+     "artists": [
+      "Leghet"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02c78ef53a3d21112b0fe9c3ce",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851c78ef53a3d21112b0fe9c3ce",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "5uqRFE0BT6TorCwrbyC74t",
+     "name": "Do You Want It - Short Version",
+     "artists": [
+      "Leghet"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02c78ef53a3d21112b0fe9c3ce",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851c78ef53a3d21112b0fe9c3ce",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "02CVPCDv939kvi2lgj7Ast",
+     "name": "Youtopia - Remix",
+     "artists": [
+      "whatlewisdoes",
+      "Acrobatik"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02ad28908ded8fab770c1f0d01",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851ad28908ded8fab770c1f0d01",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "34TCKRGPkCR0RNuux5PCPw",
+     "name": "Disturbia - Remix",
+     "artists": [
+      "whatlewisdoes",
+      "Doguez"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0205f252503be2c577644b4302",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485105f252503be2c577644b4302",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "17ANR6OKxb3aD5BYbzTDW8",
+     "name": "Fear Rejected - Remix",
+     "artists": [
+      "whatlewisdoes",
+      "Luccas Deo"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e021d3a161609b69ac61d7db6eb",
+     "image_small": "https://i.scdn.co/image/ab67616d000048511d3a161609b69ac61d7db6eb",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "7nJow5LFqSbQAbcYIOaFyJ",
+     "name": "Barefoot - Extended Mix",
+     "artists": [
+      "AAD (DE)",
+      "Chris Veron",
+      "NORÆV!"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02e65fe70aeb24a1d47bc98706",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851e65fe70aeb24a1d47bc98706",
+     "type": "single",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "5rm8EbpDQvOdtS23FHY6VA",
+     "name": "Barefoot - Instrumental",
+     "artists": [
+      "AAD (DE)",
+      "Chris Veron",
+      "NORÆV!"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02e65fe70aeb24a1d47bc98706",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851e65fe70aeb24a1d47bc98706",
+     "type": "single",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "4rhVpAEQfGtnf6f6W6CE8N",
+     "name": "Free Your Mind",
+     "artists": [
+      "DJ Willee"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e022d679ee81abe1e0dcd810d96",
+     "image_small": "https://i.scdn.co/image/ab67616d000048512d679ee81abe1e0dcd810d96",
+     "type": "single",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "5mzIG0B0uKV3q2ydNPauTW",
+     "name": "Feel It - Radio Edit",
+     "artists": [
+      "Basilone"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02c35a262647f5e1e0aaac63e6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851c35a262647f5e1e0aaac63e6",
+     "type": "single",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "genre": "paulo antonio",
+   "tracks": [
+    {
+     "id": "2tDc3VT478FtsznP9l9UVa",
+     "name": "Down In It - Short Version",
+     "artists": [
+      "Leghet"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02c78ef53a3d21112b0fe9c3ce",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851c78ef53a3d21112b0fe9c3ce",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "5uqRFE0BT6TorCwrbyC74t",
+     "name": "Do You Want It - Short Version",
+     "artists": [
+      "Leghet"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02c78ef53a3d21112b0fe9c3ce",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851c78ef53a3d21112b0fe9c3ce",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "02CVPCDv939kvi2lgj7Ast",
+     "name": "Youtopia - Remix",
+     "artists": [
+      "whatlewisdoes",
+      "Acrobatik"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02ad28908ded8fab770c1f0d01",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851ad28908ded8fab770c1f0d01",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "34TCKRGPkCR0RNuux5PCPw",
+     "name": "Disturbia - Remix",
+     "artists": [
+      "whatlewisdoes",
+      "Doguez"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0205f252503be2c577644b4302",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485105f252503be2c577644b4302",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "7nJow5LFqSbQAbcYIOaFyJ",
+     "name": "Barefoot - Extended Mix",
+     "artists": [
+      "AAD (DE)",
+      "Chris Veron",
+      "NORÆV!"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02e65fe70aeb24a1d47bc98706",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851e65fe70aeb24a1d47bc98706",
+     "type": "single",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "5rm8EbpDQvOdtS23FHY6VA",
+     "name": "Barefoot - Instrumental",
+     "artists": [
+      "AAD (DE)",
+      "Chris Veron",
+      "NORÆV!"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02e65fe70aeb24a1d47bc98706",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851e65fe70aeb24a1d47bc98706",
+     "type": "single",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "4rhVpAEQfGtnf6f6W6CE8N",
+     "name": "Free Your Mind",
+     "artists": [
+      "DJ Willee"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e022d679ee81abe1e0dcd810d96",
+     "image_small": "https://i.scdn.co/image/ab67616d000048512d679ee81abe1e0dcd810d96",
+     "type": "single",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "5mzIG0B0uKV3q2ydNPauTW",
+     "name": "Feel It - Radio Edit",
+     "artists": [
+      "Basilone"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02c35a262647f5e1e0aaac63e6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851c35a262647f5e1e0aaac63e6",
+     "type": "single",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "genre": "progre",
+   "tracks": [
+    {
+     "id": "5sgV2xDjZVgApFAOCOjUA2",
+     "name": "Mad Track - Original Mix",
+     "artists": [
+      "Nihil Young"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0231261cbcff1bb0d7232d1898",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485131261cbcff1bb0d7232d1898",
+     "type": "ep",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "2mOZIlr9k1YEOLMAMLtD7V",
+     "name": "Dopamine Injection - Original Mix",
+     "artists": [
+      "Nihil Young"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0231261cbcff1bb0d7232d1898",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485131261cbcff1bb0d7232d1898",
+     "type": "ep",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "77aaxYsbATsEFC76xRbp8c",
+     "name": "Mad Track - Boring Mix",
+     "artists": [
+      "Nihil Young"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0231261cbcff1bb0d7232d1898",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485131261cbcff1bb0d7232d1898",
+     "type": "ep",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "4stZMG75UI2rgoMpUf4ZQ6",
+     "name": "Ecstasy - Original Mix",
+     "artists": [
+      "Nihil Young"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0231261cbcff1bb0d7232d1898",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485131261cbcff1bb0d7232d1898",
+     "type": "ep",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "615XQlq6cj1lkFbJPCYYNE",
+     "name": "The End - Original Mix",
+     "artists": [
+      "Nihil Young"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0231261cbcff1bb0d7232d1898",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485131261cbcff1bb0d7232d1898",
+     "type": "ep",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "2vkhRTPaaS191JaUwFnktT",
+     "name": "Silver Bullet - Extended Mix",
+     "artists": [
+      "Tiefstone"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02222d95a86ad2c55c43579813",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851222d95a86ad2c55c43579813",
+     "type": "album",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "24YpIgjx94si8D7nFLUhIF",
+     "name": "Transerfing",
+     "artists": [
+      "Redspace"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0223bc8b157239c1bfc019d252",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485123bc8b157239c1bfc019d252",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "6uUJGwhrHR1G2nNW7nQG17",
+     "name": "Cosmic Matter",
+     "artists": [
+      "Redspace"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0223bc8b157239c1bfc019d252",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485123bc8b157239c1bfc019d252",
+     "type": "single",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "genre": "psytrance",
+   "tracks": [
+    {
+     "id": "2mrFC2k83nwz00r9lflkfz",
+     "name": "One Spliff",
+     "artists": [
+      "Rinkadink"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0279053297a33675c6a653581c",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485179053297a33675c6a653581c",
+     "type": "single",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "2Va84RmFybjZ7OhHCs8GZS",
+     "name": "Paralello",
+     "artists": [
+      "Becker"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a4e1350c993f216869fcc419",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a4e1350c993f216869fcc419",
+     "type": "single",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "6uUyAiytLS6eyDhONxO3Nj",
+     "name": "Alter Ego - Voyage & Dusty Remix",
+     "artists": [
+      "Berg",
+      "Voyage",
+      "Dusty"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0235e2bdd802dc7abbaffeb444",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485135e2bdd802dc7abbaffeb444",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "2QmNEdikUKKg57PPYiQ4ST",
+     "name": "Private Fiction",
+     "artists": [
+      "Yotopia",
+      "Talpa"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0271756ab0e47310d3de17548c",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485171756ab0e47310d3de17548c",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "6mqXeAL3vwPcw6uh6w5wQo",
+     "name": "Future Simulation",
+     "artists": [
+      "Mad Maxx",
+      "Avan7"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02e69b6f5cda5a4cf67cfab1c6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851e69b6f5cda5a4cf67cfab1c6",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "3EGWHowzkZlIII95AEshtc",
+     "name": "Victory",
+     "artists": [
+      "Raz",
+      "Upgrade"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02dd8f010b5fb0c25ee039bcf4",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851dd8f010b5fb0c25ee039bcf4",
+     "type": "single",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "1WGD0TWC4UHCyH3hRydvnO",
+     "name": "Trouble",
+     "artists": [
+      "Richie Loop"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a686cd195b0606d63aa8778b",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a686cd195b0606d63aa8778b",
+     "type": "single",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "33W9FCk7fWEHO3u0CDKQ9e",
+     "name": "Intro the Dream",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "5AN1UntfoCZGlUwBawwc9X",
+     "name": "Dream Machine",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "7HNPuQdlpIsNuqv4kYz64M",
+     "name": "Retro Futurism",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "6iwv3hLa8v4QeJs4Lrw3Ti",
+     "name": "Music is my Religion",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "7c478wSaSU7ElPBEcK7xBG",
+     "name": "Star Tek",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "2yZ399Hxkalpb0KTBHFg3o",
+     "name": "Acid Test",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "7HSWKWhI0kvmJLnFuRI4CP",
+     "name": "Trans Avanguard",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "6T0v2qtE8gNdOnykDzNzEz",
+     "name": "Beat Movement",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "2ngDn411Hqesk9W8LLQ6Qu",
+     "name": "Nirvana",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "0bVbcipX4Hq8RxYfCeS0DR",
+     "name": "Psycheadz",
+     "artists": [
+      "Meis",
+      "Nemesis (IT)"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02a6a5719f601f77cf87128ef6",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851a6a5719f601f77cf87128ef6",
+     "type": "album",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "1pnXGUikGlGi6UU7hZl8vm",
+     "name": "Correnteza",
+     "artists": [
+      "Zanon"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e028f668bb864b4fe141336010b",
+     "image_small": "https://i.scdn.co/image/ab67616d000048518f668bb864b4fe141336010b",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "0zHbc5e4Plr237qbSbsnLS",
+     "name": "Indomable",
+     "artists": [
+      "Indira Paganotto"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02fbe352af9268c4c7bb6ba1cc",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851fbe352af9268c4c7bb6ba1cc",
+     "type": "ep",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "5smrx64hUGut1EkyfmItoY",
+     "name": "Wild Heart",
+     "artists": [
+      "Indira Paganotto"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02fbe352af9268c4c7bb6ba1cc",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851fbe352af9268c4c7bb6ba1cc",
+     "type": "ep",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "4cJk806LjqIrZhYEELvn3l",
+     "name": "Kiss My Ass Cowboy",
+     "artists": [
+      "Indira Paganotto"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02fbe352af9268c4c7bb6ba1cc",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851fbe352af9268c4c7bb6ba1cc",
+     "type": "ep",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "3zFiCMze9XNQ4HmBL3jYfb",
+     "name": "Cute But Psycho",
+     "artists": [
+      "Indira Paganotto"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02fbe352af9268c4c7bb6ba1cc",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851fbe352af9268c4c7bb6ba1cc",
+     "type": "ep",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "6JwHfi2PHNa1KRQF5CKHeo",
+     "name": "Last Song We Danced To - Slowed Down",
+     "artists": [
+      "Cheat Codes"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02c9e4a3144adece8c21221270",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851c9e4a3144adece8c21221270",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "1eTPLregW76wKNnLU1kRF5",
+     "name": "Last Song We Danced To - Sped Up",
+     "artists": [
+      "Cheat Codes"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02189ad99c743c725785a8c782",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851189ad99c743c725785a8c782",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "3esGESA1cOoKWyOXm6XRrQ",
+     "name": "Awakenings",
+     "artists": [
+      "Raz"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e0276aeff8b052c7a2a402a5e1e",
+     "image_small": "https://i.scdn.co/image/ab67616d0000485176aeff8b052c7a2a402a5e1e",
+     "type": "single",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "genre": "reflexivos",
+   "tracks": [
+    {
+     "id": "0ahVsOYE5nzAuX0J0UFfWi",
+     "name": "Madre Vida - R3HAB Remix",
+     "artists": [
+      "Cumbiafrica",
+      "R3HAB"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e02d730230c4ef41ca450fa79e3",
+     "image_small": "https://i.scdn.co/image/ab67616d00004851d730230c4ef41ca450fa79e3",
+     "type": "single",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "372SGUZYoWNRJYwCrQ6V6W",
+     "name": "My Place (Marc Gonen Remix)",
+     "artists": [
+      "Josh Baker",
+      "Poppy Baskcomb",
+      "Marc Gonen"
+     ],
+     "image": "https://i.scdn.co/image/ab67616d00001e023f9f1d6e34f0d63c77ab37e9",
+     "image_small": "https://i.scdn.co/image/ab67616d000048513f9f1d6e34f0d63c77ab37e9",
+     "type": "single",
+     "date": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

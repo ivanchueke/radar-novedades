@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="radar-token" content="__TOKEN__">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RadarNovedades</title>
+<meta name="description" content="Las novedades de música electrónica de la semana, por género">
+<meta name="theme-color" content="#050A12">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RadarNovedades">
+<meta property="og:description" content="Las novedades de música electrónica de la semana, por género">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="RadarNovedades">
+<meta name="twitter:description" content="Las novedades de música electrónica de la semana, por género">
+<meta name="radar-auth-src" content="static/auth.js?v=9bcd6aae01">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23050A12'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%234FD8EB' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='12' fill='none' stroke='%234FD8EB' stroke-opacity='.5' stroke-width='2'/%3E%3Cpath d='M32 32 50 18' stroke='%234FD8EB' stroke-width='3'/%3E%3Ccircle cx='42' cy='38' r='4' fill='%23E0F0FF'/%3E%3C/svg%3E">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://open.spotify.com https://embed-cdn.spotifycdn.com 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src https: data:; frame-src https://open.spotify.com; connect-src 'self' https://accounts.spotify.com https://api.spotify.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="static/app.css?v=a8480ce52b">
+</head>
+<body>
+<div id="bg" aria-hidden="true"></div>
+<div id="flash" aria-hidden="true"></div>
+<a class="skip" href="#list">Ir a la lista de temas</a>
+
+<header id="top">
+  <div class="hud">
+    <div class="brand-blk tf">
+      <svg class="tframe" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" vector-effect="non-scaling-stroke" d="M0 30 L6 0 H62 L66 8 H100 V100 H0 Z"/></svg>
+      <h1 class="brand">Radar<span>Novedades</span></h1>
+      <div class="sub" id="week">Las novedades de la semana, por género.</div>
+    </div>
+    <dl class="tele" aria-label="Datos de la semana">
+      <div class="ro"><dt>SEM</dt><dd id="rweek">--</dd></div>
+      <div class="ro"><dt>ACT</dt><dd id="rgen">--.--</dd></div>
+      <div class="ro"><dt>TRK</dt><dd id="rtot">---</dd></div>
+      <div class="ro"><dt>CORAZONES</dt><dd id="rlikes">000</dd></div>
+      <div class="ro ro-heard"><dt>ESCUCHADOS</dt><dd><span id="rheard">0/0</span><span class="segbar" id="heardbar" aria-hidden="true"></span></dd></div>
+    </dl>
+    <div class="search">
+      <div class="sbox"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill-rule="evenodd"><path d="M10 4a6 6 0 1 0 3.5 10.9l4.8 4.8 1.4-1.4-4.8-4.8A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+        <input id="q" type="search" placeholder="Buscar tema o artista" aria-label="Buscar tema o artista" autocomplete="off">
+        <button class="kbd" id="palbtn" type="button" aria-label="Abrir la paleta de comandos (Ctrl K)" title="Paleta de comandos (Ctrl K o /)"><kbd>Ctrl</kbd><kbd>K</kbd></button></div>
+      <label class="chk" id="qallwrap"><input type="checkbox" id="qall"> en todos los géneros</label>
+      <button class="ib setbtn" id="setbtn" type="button" aria-label="Ajustes" title="Ajustes" aria-expanded="false" aria-controls="setpop"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill-rule="evenodd"><path d="M10.3 2h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6L2 13.7v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7zM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg></button>
+      <div class="setpop" id="setpop" role="group" aria-label="Ajustes" hidden><span class="lbl">Ajustes</span></div>
+    </div>
+    <div class="sys">
+      <button class="sw" id="lite" type="button" role="switch" aria-checked="false" title="Apaga animaciones y efectos"><span class="led" aria-hidden="true"></span>Liviano</button>
+      <button class="sw" id="snd" type="button" role="switch" aria-checked="false" title="Sonidos cortos de la interfaz (nunca mientras suena un tema)"><span class="led" aria-hidden="true"></span>Sonido</button>
+      <div class="authbox" id="authbox" hidden>
+        <button class="btn primary sweep" id="authin" type="button" hidden>Conectar Spotify</button>
+        <span class="authuser" id="authuser" hidden><span class="led ok" aria-hidden="true"></span><span id="authname"></span></span>
+        <button class="btn" id="authout" type="button" hidden>Salir</button>
+        <span class="authnote" id="authnote">La conexión dura esta pestaña. No guardamos tu sesión.</span>
+      </div>
+      <p class="authnote authiso" id="authiso" hidden>Solo agrega: temas a playlists tuyas (nuevas o las que elijas) y a tus Me gusta. Nunca borra ni cambia lo que ya tenés, ni toca cuentas de otros.</p>
+    </div>
+  </div>
+  <nav class="chan" aria-label="Géneros">
+    <div id="tabs" role="group" aria-label="Géneros"></div>
+    <span id="tabul" aria-hidden="true"></span>
+  </nav>
+</header>
+
+<div id="msg" role="status" aria-live="polite"></div>
+<div class="friends static-only" id="friends"><span class="flong">Escuchá con ▶. Si tenés sesión de Spotify en el navegador suena completo y podés guardar con el +. Armá tu lista y usá Copiar links.</span><span class="fshort">Escuchá con ▶ y armá tu lista con +.</span><button class="ib fclose" id="fclose" type="button" aria-label="Cerrar la ayuda" title="Cerrar la ayuda"></button></div>
+
+<div class="console">
+  <section id="scope" class="frame" aria-labelledby="scopeh">
+    <button class="scopestrip" id="scopestrip" type="button" aria-expanded="false" aria-controls="scope">
+      <span class="lbl">Radar</span><span class="stripdays" id="stripdays" aria-hidden="true"></span><span class="lbl">Abrir</span>
+    </button>
+    <div class="shead">
+      <h2 class="lbl" id="scopeh">Radar <span class="sep">//</span> <span id="scode">---</span></h2>
+      <span class="ro-inline"><span class="lbl">Señales</span> <span class="val" id="scount">000</span></span>
+      <button class="btn" id="scopeclose" type="button">Cerrar</button>
+    </div>
+    <div class="scopebox" id="scopebox">
+      <canvas id="scopecv" aria-hidden="true"></canvas>
+      <div class="scopetip" id="scopetip" hidden></div>
+    </div>
+    <p class="hint scopehelp">Cada punto es un tema: el ángulo es el día en que salió y la distancia al centro, si es single, EP o álbum. Tocá uno para escucharlo.</p>
+    <dl class="legend" aria-label="Temas por tipo">
+      <div class="ro"><dt>SGL</dt><dd id="nsgl">00</dd></div>
+      <div class="ro"><dt>EP</dt><dd id="nep">00</dd></div>
+      <div class="ro"><dt>ALB</dt><dd id="nalb">00</dd></div>
+    </dl>
+    <div class="days" id="days" role="img" aria-label="Temas por día de la semana"></div>
+    <div class="newart local-only" id="newart" hidden>
+      <span class="lbl">Artistas nuevos en el radar</span>
+      <ul id="newartl"></ul>
+    </div>
+  </section>
+
+  <main id="main">
+    <div class="gh tf">
+      <svg class="tframe" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" vector-effect="non-scaling-stroke" d="M0 100 V0 H38 L42 12 H100"/></svg>
+      <span class="gcode" id="gcode" aria-hidden="true">---</span>
+      <h2 class="gname" id="gname"></h2>
+      <span class="gcount"><span id="gcount" class="sr-only" aria-live="polite"></span><span id="gcountv" aria-hidden="true"></span></span>
+    </div>
+    <div class="tools">
+      <label class="sel2"><span class="lbl">Orden</span>
+        <select id="sort" aria-label="Ordenar">
+          <option value="fecha">Fecha (nuevos primero)</option>
+          <option value="artista">Artista (A–Z)</option>
+          <option value="tipo">Tipo</option>
+        </select>
+      </label>
+      <button class="btn" id="unheard" aria-pressed="false" type="button">Solo sin escuchar</button>
+      <button class="btn" id="likedonly" aria-pressed="false" type="button">Solo con corazón</button>
+      <button class="btn" id="sumall" type="button">Sumar todos</button>
+      <button class="btn" id="sumlikes" type="button">Sumar los con corazón</button>
+      <button class="btn primary" id="savelikes" type="button" hidden>Guardar corazones en Me gusta (0)</button>
+      <button class="btn local-only" id="reload" type="button">Recargar</button>
+    </div>
+    <ul id="list" aria-label="Temas"></ul>
+  </main>
+
+  <aside id="panel" class="frame" aria-label="Carrito">
+    <div class="pscroll">
+      <div class="grabber" aria-hidden="true"></div>
+      <div class="phead">
+        <h2>Carrito</h2><span class="badge" id="pbadge">0</span>
+        <button class="btn" id="pclose" type="button">Cerrar</button>
+      </div>
+      <div class="ctop">
+        <label class="chk callsel"><input type="checkbox" id="callsel"> Todo el carrito</label>
+        <span class="val" id="pcount"></span>
+      </div>
+      <div id="cgroups"></div>
+      <div class="cbar" id="cbar">
+        <div class="cbarhead"><span class="val" id="selcount">000 seleccionados</span><span class="segbar" id="selbar" aria-hidden="true"></span></div>
+        <div class="cbarbtns">
+          <button class="btn primary sweep" id="cnew" type="button" disabled>Playlist nueva</button>
+          <button class="btn" id="cadd" type="button" disabled>Agregar a playlist…</button>
+        </div>
+        <p class="hint" id="savehint"></p>
+      </div>
+      <div id="cresult" class="cresult" aria-live="polite"></div>
+      <div class="pactions">
+        <button class="btn" id="plisten" disabled type="button">Escuchar</button>
+        <button class="btn" id="pcopy" disabled type="button">Copiar links</button>
+        <button class="btn" id="pshare" hidden type="button">Compartir</button>
+        <button class="btn" id="pclear" disabled type="button">Vaciar</button>
+      </div>
+      <textarea id="manual" rows="6" readonly hidden aria-label="Links para copiar a mano"></textarea>
+      <div class="hint">Copiar links: pegalos en una playlist de Spotify de escritorio (Ctrl+V).</div>
+    </div>
+  </aside>
+</div>
+
+<div id="backdrop" hidden></div>
+<button class="btn primary" id="drawerbtn" type="button" aria-expanded="false" aria-controls="panel">Carrito <span class="badge" id="fabn">0</span></button>
+<div id="undo" role="status" aria-live="polite" hidden></div>
+
+<div id="foot" class="frame" hidden>
+  <div id="now">
+    <div class="cvwrap">
+      <svg class="ret" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="r1" cx="50" cy="50" r="48"/><circle class="r2" cx="50" cy="50" r="44"/></svg>
+      <div class="nocover"></div>
+    </div>
+    <div class="info"><span class="lbl" id="nowlbl">Sonando</span><div class="t" id="nowt"></div><div class="a" id="nowa"></div></div>
+    <a class="ib sp" id="nowsp" target="_blank" rel="noopener" aria-label="Abrir en Spotify" title="Abrir en Spotify" hidden></a>
+  </div>
+  <div class="ctl">
+    <button class="round" id="prev" type="button" aria-label="Tema anterior" title="Anterior (K)"></button>
+    <button class="round main" id="pp" type="button" aria-label="Pausar o seguir" title="Pausa / seguir (espacio)"></button>
+    <button class="round" id="next" type="button" aria-label="Tema siguiente" title="Siguiente (J)"></button>
+    <button class="ib lk" id="nowlike" type="button" aria-pressed="false" aria-label="Corazón al tema que suena" title="Corazón (L)"></button>
+    <button class="btn" id="nowadd" type="button" aria-label="Sumar al carrito" title="Sumar al carrito (A)"></button>
+    <button class="ib slotbtn" id="slotbtn" type="button" aria-label="Mostrar u ocultar el reproductor de Spotify" aria-expanded="true" aria-controls="slot"></button>
+  </div>
+  <div class="meter">
+    <div class="ptime"><span class="val" id="tpos">--:--</span><span class="segbar" id="prog" aria-hidden="true"></span><span class="val" id="tdur">--:--</span></div>
+    <canvas id="spec" aria-hidden="true"></canvas>
+  </div>
+  <div class="slot" id="slot">
+    <span class="lbl slotlbl" aria-hidden="true">Señal</span>
+    <div id="embed"></div>
+  </div>
+  <div id="phint" hidden>Tocá ▶ dentro del reproductor.</div>
+</div>
+
+<div id="pal" class="overlay" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="palh">
+    <h2 class="sr-only" id="palh">Paleta de comandos</h2>
+    <div class="palin"><span class="prompt" aria-hidden="true">&gt;</span>
+      <input id="palq" type="text" autocomplete="off" spellcheck="false" placeholder="Buscar género, tema o acción" aria-label="Buscar género, tema o acción" role="combobox" aria-expanded="true" aria-controls="palres" aria-autocomplete="list"></div>
+    <ul id="palres" role="listbox" aria-label="Resultados"></ul>
+    <div class="palfoot hint"><kbd>↑</kbd> <kbd>↓</kbd> elegir · <kbd>Enter</kbd> ejecutar · <kbd>Esc</kbd> cerrar</div>
+  </div>
+</div>
+
+<div id="cndlg" class="overlay" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="cnh">
+    <h2 class="dlgh" id="cnh">Playlist nueva</h2>
+    <label class="field"><span class="lbl">Nombre</span><input id="cnname" maxlength="100" autocomplete="off"></label>
+    <p class="hint" id="cninfo"></p>
+    <p class="hint authvis" hidden>Se crea como playlist nueva en tu cuenta. Spotify puede dejarla pública en tu perfil.</p>
+    <p class="derr" id="cnerr" role="alert" hidden></p>
+    <div class="pactions">
+      <button class="btn primary sweep" id="cnok" type="button">Crear</button>
+      <button class="btn" id="cncancel" type="button">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<div id="cadlg" class="overlay" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="cah">
+    <h2 class="dlgh" id="cah">Agregar a playlist</h2>
+    <div class="cafind">
+      <input id="caq" type="search" placeholder="Buscar en tus playlists" aria-label="Buscar en tus playlists" autocomplete="off">
+      <button class="btn" id="carefresh" type="button">Actualizar</button>
+    </div>
+    <p class="hint" id="cainfo" aria-live="polite"></p>
+    <ul id="calist" aria-label="Tus playlists"></ul>
+    <p class="ccheck" id="caconfirm"></p>
+    <p class="derr" id="caerr" role="alert" hidden></p>
+    <div class="pactions">
+      <button class="btn primary sweep" id="caok" type="button" disabled>Agregar</button>
+      <button class="btn" id="cacancel" type="button">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<div id="cmenu" class="cmenu" role="menu" aria-label="Opciones del tema" hidden></div>
+
+<div id="boot" hidden aria-hidden="true"><div class="bootbox frame"><pre id="bootlog"></pre><span class="hint">Tocá o apretá una tecla para saltear</span></div></div>
+
+<script src="static/fx.js?v=5d06789b01" defer></script>
+<script src="static/app.js?v=ac04ed2a1c" defer></script>
+</body>
+</html>
